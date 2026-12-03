@@ -2,7 +2,7 @@
 
 ## vNext (forked)
 
-- Update App base image to v21.0.12
+- Update App base image to v21.1.1
 - Remove hardcoded service names, use argument value from s6
 - Use a 5s startup healthcheck interval
 - Merge changes from upstream
