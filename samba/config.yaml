@@ -1,5 +1,5 @@
 ---
-version: 12.10.0.2
+version: 12.11.0.1
 slug: samba
 name: Samba share with features
 description: Expose Home Assistant folders with SMB/CIFS
@@ -11,6 +11,7 @@ hassio_api: true
 host_network: true
 image: ghcr.io/lmagyar/{arch}-addon-samba-interface
 init: false
+log_format: timestamp
 map:
   - local_apps:rw
   - all_app_configs:rw
