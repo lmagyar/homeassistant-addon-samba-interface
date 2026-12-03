@@ -1,6 +1,6 @@
 # Changelog
 
-## vNext (forked)
+## 12.11.0.1 (forked)
 
 - Update App base image to v21.1.1
 - Remove hardcoded service names, use argument value from s6
