@@ -8,7 +8,7 @@ ENV LANG=C.UTF-8
 # Setup base
 RUN \
     apk add --no-cache \
-        samba=4.23.8-r0 \
+        samba=4.23.14-r0 \
         wsdd=0.9-r0 \
     \
     && mkdir -p /var/lib/samba \
