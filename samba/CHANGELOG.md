@@ -3,6 +3,7 @@
 ## vNext (forked)
 
 - Update samba to v4.23.15-r0
+- Refactor finish scripts
 - Update App base image to v22
 - Bump Alpine to v3.25
 
