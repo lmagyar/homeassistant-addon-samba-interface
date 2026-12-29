@@ -2,7 +2,7 @@
 
 ## vNext (forked)
 
-- Update samba to v4.23.14-r0
+- Update samba to v4.23.15-r0
 - Update App base image to v22
 - Bump Alpine to v3.25
 
